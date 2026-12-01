@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 01/12/2026
 
 ## AIM:
 
@@ -20,7 +20,6 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-
 
 
 ## Output:
